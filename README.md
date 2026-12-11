@@ -36,7 +36,7 @@ Plant_Biodiversity_Project/
 ## Reproduire l'analyse
 
 ```bash
-git clone https://github.com/ratatons/Plant_Biodiversity_Project.git
+git clone https://github.com/ratatatataou/Plant_Biodiversity_Project
 cd Plant_Biodiversity_Project
 pip install -r requirements.txt
 jupyter notebook notebooks/analyse.ipynb      # puis Kernel > Restart and Run All
