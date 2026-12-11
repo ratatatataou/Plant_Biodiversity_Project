@@ -6,7 +6,7 @@ Petit projet d'analyse de données biologiques : on étudie la biomasse de cinq 
 
 ## Auteur
 
-Kouider Oussama – Master 1 Biodiversité et Physiologie Végétale, Université Frères Mentouri – Constantine 1.
+Kouider Oussama et Djebli nizar – Master 1 Biodiversité et Physiologie Végétale, Université Frères Mentouri – Constantine 1.
 
 ## Contenu du dépôt
 
@@ -36,7 +36,7 @@ Plant_Biodiversity_Project/
 ## Reproduire l'analyse
 
 ```bash
-git clone https://github.com/<utilisateur>/Plant_Biodiversity_Project.git
+git clone https://github.com/ratatons/Plant_Biodiversity_Project.git
 cd Plant_Biodiversity_Project
 pip install -r requirements.txt
 jupyter notebook notebooks/analyse.ipynb      # puis Kernel > Restart and Run All
