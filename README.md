@@ -57,3 +57,4 @@ Tous les fichiers de `results/` et `figures/` sont régénérés par le notebook
 - La surface foliaire est fortement liée à la biomasse (r ≈ 0,86).
 - Les corrélations climat / croissance sont proches de zéro quand toutes les espèces sont mélangées, car les espèces réagissent de façon opposée : le climat doit être étudié espèce par espèce.
 - Ce sont des corrélations, pas des preuves de causalité.
+.
